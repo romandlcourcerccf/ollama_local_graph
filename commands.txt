@@ -1,0 +1,3 @@
+ uv venv ollama-local-graph
+ source ./ollama-local-graph/bin/activate
+ uv pip install -r ./requirements.txt 
